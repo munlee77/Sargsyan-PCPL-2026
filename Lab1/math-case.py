@@ -1,3 +1,4 @@
+""" Функциональная парадигма """
 import math
 import sys
 

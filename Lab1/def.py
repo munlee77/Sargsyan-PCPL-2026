@@ -1,3 +1,4 @@
+"""Процедурная программа"""
 import math
 import sys
 

@@ -1,4 +1,4 @@
-from lab_python_oop.rectangle import Rectangle
+from Lab2.lab_python_oop.rectangle import Rectangle
 
 class Square(Rectangle):
     """Класс Квадрат."""

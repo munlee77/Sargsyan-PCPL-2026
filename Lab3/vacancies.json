@@ -1,0 +1,33 @@
+
+[
+    {
+        "job-name": "Программист Python",
+        "salary": 150000,
+        "company": "Яндекс"
+    },
+    {
+        "job-name": "Аналитик данных",
+        "salary": 120000,
+        "company": "Сбер"
+    },
+    {
+        "job-name": "Программист Java",
+        "salary": 180000,
+        "company": "VK"
+    },
+    {
+        "job-name": "Менеджер",
+        "salary": 90000,
+        "company": "Озон"
+    },
+    {
+        "job-name": "программист python",
+        "salary": 160000,
+        "company": "Т-Банк"
+    },
+    {
+        "job-name": "Программист C++",
+        "salary": 170000,
+        "company": "Авито"
+    }
+]

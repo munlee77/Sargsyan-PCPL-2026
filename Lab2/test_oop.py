@@ -1,8 +1,8 @@
 import unittest
 import math
-from lab_python_oop.rectangle import Rectangle
-from lab_python_oop.circle import Circle
-from lab_python_oop.square import Square
+from Lab2.lab_python_oop.rectangle import Rectangle
+from Lab2.lab_python_oop.circle import Circle
+from Lab2.lab_python_oop.square import Square
 
 class TestGeometricFigures(unittest.TestCase):
 

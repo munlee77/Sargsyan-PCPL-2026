@@ -1,5 +1,5 @@
-from lab_python_oop.geometric_figure import GeometricFigure
-from lab_python_oop.figure_color import FigureColor
+from Lab2.lab_python_oop.geometric_figure import GeometricFigure
+from Lab2.lab_python_oop.figure_color import FigureColor
 
 class Rectangle(GeometricFigure):
     """Класс Прямоугольник."""
